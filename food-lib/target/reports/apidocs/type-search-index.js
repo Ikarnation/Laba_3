@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ru.example.food","l":"Food"},{"p":"ru.example.food","l":"Fruit"},{"p":"ru.example.food","l":"Meat"},{"p":"ru.example.food","l":"Nutrition"},{"p":"ru.example.food","l":"Vegetable"}];updateSearchResults();

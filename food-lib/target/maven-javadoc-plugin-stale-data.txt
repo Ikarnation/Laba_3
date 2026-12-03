@@ -1,0 +1,48 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'D:/Unik_/Kurs_2/ВВРПО/ВвРПО/lab_3/food-lib/src/main/java'
+-author
+-bottom
+'Copyright &#169; 1980. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'D:/Unik_/Kurs_2/ВВРПО/ВвРПО/lab_3/food-lib/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'food-lib 1.0.0 API'
+-notimestamp
+-use
+-version
+-windowtitle
+'food-lib 1.0.0 API'
+ru.example.food
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\src\main\java = 1795173037731
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\allclasses-index.html = 1796212169334
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\allpackages-index.html = 1796212169337
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\copy.svg = 1796212169368
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\element-list = 1796212169270
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\help-doc.html = 1796212169363
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\index-all.html = 1796212169354
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\index.html = 1796212169359
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\link.svg = 1796212169370
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\member-search-index.js = 1796212169342
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\module-search-index.js = 1796212169338
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\overview-tree.html = 1796212169317
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\package-search-index.js = 1796212169339
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\script.js = 1796212169367
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\search-page.js = 1796212169375
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\search.html = 1796212169357
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\search.js = 1796212169373
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\stylesheet.css = 1796212169365
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\tag-search-index.js = 1796212169343
+D:\Unik_\Kurs_2\ВВРПО\ВвРПО\lab_3\food-lib\target\reports\apidocs\type-search-index.js = 1796212169341
